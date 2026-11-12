@@ -85,6 +85,7 @@ bash scripts/collect-platform-snapshot.sh
 - `references/coder-and-ray.md`：Coder、KubeRay、Ray Dashboard 专项手册。
 - `references/swe-bench-pro.md`：代用户发现 Coder 执行环境、连接模型、运行已有安装入口并验收；包含 DinD 架构与图示入口，不让使用者手工拼平台前置条件。
 - `references/change-and-recovery.md`：安全变更、回滚和清理。
+- [SWE-bench Pro 从零入口](references/swe-bench-pro.md#工作区创建入口)从已登录的外部 Coder 会话创建两套工作区，运行正式任务并校验提交。工作区内调用时，入口会在发出 Coder 请求前拒绝。
 - `scripts/collect-platform-snapshot.sh`：只读证据采集脚本。
 
 ## Skill 更新与交付
