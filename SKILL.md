@@ -43,7 +43,7 @@ description: 面向平台维护者，部署、巡检和排查 yancanmao/npu-priv
 的同一知识包。比较适用条件再查当前现场；历史已确认原因不等于当前根因，恢复与验收状态独立记录。
 涉及多集群同步、闲置回收或工作区指标接入时，读 [references/deployment.md](references/deployment.md) 的专项验收；一个集群通过不能代替其他集群发布。
 涉及 Coder、RayCluster 或 Ray Dashboard 时读 [references/coder-and-ray.md](references/coder-and-ray.md)。
-涉及 SWE-bench Pro 安装、其他人复用或新 CPU 执行工作区时，先读 [references/swe-bench-pro.md](references/swe-bench-pro.md)。按其中从零、部分、完整三条路径核对能力、补齐缺项并验收。每个新实验默认新建独立 NPU devbox、vLLM 和 CPU 工作区；用户明确指定时才复用指定 NPU devbox；继续同一轮时先核对本轮资源；平台前置条件由 ops 处理，不让使用者排查 Docker、镜像或 socket。区分模型服务、旧工作区恢复与新用户部署验收。 创建工作区统一从已登录的外部 Coder 会话走参考文档中的命令入口，禁止在 devbox 内创建。
+涉及 SWE-bench Pro 安装、其他人复用或新 CPU 执行工作区时，先读 [references/swe-bench-pro.md](references/swe-bench-pro.md)。按其中从零、部分、完整三条路径核对能力、补齐缺项并验收。固定 200 题先核对正式入口、目标平台全量 ARM64 镜像及任务容器资源。每个新实验默认新建独立 NPU devbox、vLLM 和 CPU 工作区；用户明确指定时才复用指定 NPU devbox；继续同一轮时先核对本轮资源；平台前置条件由 ops 处理，不让使用者排查 Docker、镜像或 socket。区分模型服务、旧工作区恢复与新用户部署验收。 创建工作区统一从已登录的外部 Coder 会话走参考文档中的命令入口，禁止在 devbox 内创建。
 涉及变更、停止和清理时读 [references/change-and-recovery.md](references/change-and-recovery.md)。
 涉及模型/上传目录 NFS 时，先读[共享存储部署与验收](references/shared-nfs.md)。不能把服务端已有导出当作客户端和工作区已接通。
 
